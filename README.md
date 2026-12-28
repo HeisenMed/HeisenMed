@@ -35,11 +35,11 @@ Same mindset, new lab: test, measure, improve. Now the raw material is data.
 
 <h4 align="center">📊 Data & Machine Learning</h4>
 
-<p align="center"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"> <img alt="ETL / ELT" src="https://img.shields.io/badge/ETL_%2F_ELT-0A6FE0?style=for-the-badge"> <img alt="SQL" src="https://img.shields.io/badge/SQL-19A5C4?style=for-the-badge"></p>
+<p align="center"><img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"> <img alt="ETL / ELT" src="https://img.shields.io/badge/ETL_%2F_ELT-0A6FE0?style=for-the-badge"> <img alt="SQL" src="https://img.shields.io/badge/SQL-19A5C4?style=for-the-badge"></p>
 
 <h4 align="center">⚙️ Backend, Cloud & Tools</h4>
 
-<p align="center"><img alt="Python, FastAPI, Java, PostgreSQL, Supabase, React, Vite, Google Cloud, Docker, Linux, Git, Vercel" src="https://skillicons.dev/icons?i=py,fastapi,java,postgres,supabase,react,vite,gcp,docker,linux,git,vercel&perline=12"></p>
+<p align="center"><img alt="Python, FastAPI, Java, PostgreSQL, Supabase, React, Vite, Google Cloud, Cloudflare, Docker, Linux, Git, Vercel" src="https://skillicons.dev/icons?i=py,fastapi,java,postgres,supabase,react,vite,gcp,cloudflare,docker,linux,git,vercel&perline=12"></p>
 
 ## 🔬 Featured projects
 
